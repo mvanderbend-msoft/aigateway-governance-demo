@@ -15,8 +15,8 @@ jobs:
     name: Policies match expected-policies.json
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: azure/login@v2
+      - uses: actions/checkout@v7
+      - uses: azure/login@v3
         with:
           client-id: ${{ vars.OUTSIDER_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
@@ -40,8 +40,8 @@ jobs:
           - identity: outsider
             client: OUTSIDER_CLIENT_ID
     steps:
-      - uses: actions/checkout@v4
-      - uses: azure/login@v2
+      - uses: actions/checkout@v7
+      - uses: azure/login@v3
         with:
           client-id: ${{ vars[matrix.client] }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
