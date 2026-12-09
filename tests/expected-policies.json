@@ -1,0 +1,246 @@
+{
+  "gateway": [
+    {
+      "type": "costLimit",
+      "id": "gateway-monthly-total-cap",
+      "amount": 10000.0,
+      "period": "month",
+      "counterKey": [],
+      "scope": "workspace"
+    }
+  ],
+  "aliases": {
+    "claude-haiku-5-5": [
+      {
+        "type": "requestRateLimit",
+        "count": 30,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-haiku-5-5-daily-per-user",
+        "amount": 5.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-haiku-5-5-monthly-group-shared",
+        "amount": 1000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-haiku-5-5-power": [
+      {
+        "type": "requestRateLimit",
+        "count": 60,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-haiku-5-5-power-daily-per-user",
+        "amount": 20.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-haiku-5-5-power-monthly-group-shared",
+        "amount": 5000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-opus-5": [
+      {
+        "type": "requestRateLimit",
+        "count": 30,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-daily-per-user",
+        "amount": 25.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-monthly-group-shared",
+        "amount": 1000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-opus-5-5": [
+      {
+        "type": "requestRateLimit",
+        "count": 30,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-5-daily-per-user",
+        "amount": 25.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-5-monthly-group-shared",
+        "amount": 1000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-opus-5-5-power": [
+      {
+        "type": "requestRateLimit",
+        "count": 60,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-5-power-daily-per-user",
+        "amount": 100.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-5-power-monthly-group-shared",
+        "amount": 5000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-opus-5-power": [
+      {
+        "type": "requestRateLimit",
+        "count": 60,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-power-daily-per-user",
+        "amount": 100.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-opus-5-power-monthly-group-shared",
+        "amount": 5000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-sonnet-5": [
+      {
+        "type": "requestRateLimit",
+        "count": 30,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-sonnet-5-daily-per-user",
+        "amount": 15.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-sonnet-5-monthly-group-shared",
+        "amount": 1000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ],
+    "claude-sonnet-5-power": [
+      {
+        "type": "requestRateLimit",
+        "count": 60,
+        "period": "minute",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-sonnet-5-power-daily-per-user",
+        "amount": 50.0,
+        "period": "day",
+        "counterKey": [
+          "identity"
+        ],
+        "scope": "resource"
+      },
+      {
+        "type": "costLimit",
+        "id": "claude-sonnet-5-power-monthly-group-shared",
+        "amount": 5000.0,
+        "period": "month",
+        "counterKey": [],
+        "scope": "resource"
+      }
+    ]
+  }
+}

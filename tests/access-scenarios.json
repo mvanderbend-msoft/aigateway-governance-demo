@@ -1,0 +1,11 @@
+[
+  { "identity": "regular-user", "alias": "claude-haiku-5-5",       "expect": 200, "why": "Claude Coding Users group has access to the regular aliases" },
+  { "identity": "regular-user", "alias": "claude-haiku-5-5-power", "expect": 403, "why": "Power aliases are for the Power Users group only" },
+  { "identity": "regular-user", "alias": "claude-opus-5-power",    "expect": 403, "why": "Power aliases are for the Power Users group only" },
+
+  { "identity": "power-user",   "alias": "claude-haiku-5-5-power", "expect": 200, "why": "Power Users group has access to the power aliases" },
+  { "identity": "power-user",   "alias": "claude-haiku-5-5",       "expect": 200, "why": "Power Users group also has access to the regular aliases" },
+
+  { "identity": "outsider",     "alias": "claude-haiku-5-5",       "expect": 403, "why": "Not in any group; Reader on the gateway does not grant model access" },
+  { "identity": "outsider",     "alias": "claude-haiku-5-5-power", "expect": 403, "why": "Not in any group" }
+]
