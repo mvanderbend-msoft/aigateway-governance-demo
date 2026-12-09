@@ -46,3 +46,8 @@ Set these **repository variables** (Settings > Secrets and variables > Actions >
 ## Making a change
 
 To change a limit, update `tests/expected-policies.json` and the gateway in the same pull request. To add a scenario, add a line to `tests/access-scenarios.json`.
+
+## Troubleshooting
+
+- **AADSTS700213 (no matching federated identity record):** GitHub can use immutable IDs in the subject, for example `repo:<owner>@<owner-id>/<repo>@<repo-id>:ref:refs/heads/main`. Copy the exact subject from the error into the federated credential.
+- **AADSTS53003 (blocked by Conditional Access):** a tenant policy for workload identities blocked the runner's IP. Rerun the job, or use a self-hosted runner in an allowed network.
